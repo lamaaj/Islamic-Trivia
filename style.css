@@ -58,3 +58,17 @@ input {
     font-style: italic;
     color: #9ca3af;
 }
+
+#countPicker h4 {
+    margin: 10px 0 0;
+}
+#countOptions button {
+    background: #374151;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 6px;
+}
+#countOptions button.selected {
+    background: #4caf50;
+    border-color: white;
+}

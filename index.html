@@ -13,10 +13,18 @@
     <h3>Choose a Category</h3>
     </div>
 
+    <div id="countPicker">
+        <h4>Number of Questions</h4>
+        <div id="countOptions">
+            <button class="selected" onclick="setQuestionCount(10, this)">10</button>
+            <button onclick="setQuestionCount(20, this)">20</button>
+            <button onclick="setQuestionCount(50, this)">50</button>
+        </div>
+    </div>
+
     <div id="menu">
         <button onclick="startGame('general')">General</button>
         <button onclick="startGame('quran')">Quran</button>
-        <button onclick="startGame('fiqh')">Fiqh</button>
         <button onclick="startGame('arabic')">Arabic Alphabet</button>
     </div>
 

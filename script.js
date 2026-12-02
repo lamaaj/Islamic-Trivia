@@ -3,10 +3,22 @@ let currentQuestion = 0;
 let score = 0;
 let wrongAnswers = [];
 
-const MAX_QUESTIONS = 10;
+// Number of questions per game (chosen by the player on the menu screen)
+let questionCount = 10;
 
 // How long feedback + references stay on screen before the next question (ms)
 const FEEDBACK_DELAY = 5000;
+
+// --------------------------- Choose number of questions
+
+function setQuestionCount(count, clickedButton) {
+    questionCount = count;
+
+    // Highlight the selected option
+    document.querySelectorAll("#countOptions button").forEach(btn => {
+        btn.classList.toggle("selected", btn === clickedButton);
+    });
+}
 
 // --------------------------- Load selected category
 
@@ -26,9 +38,10 @@ async function startGame(category) {
         return;
     }
 
-    // Shuffle, then cap at MAX_QUESTIONS
+    // Shuffle, then cap at the chosen number of questions
+    // (if a category has fewer questions than chosen, all of them are used)
     quizData.sort(() => Math.random() - 0.5);
-    quizData = quizData.slice(0, MAX_QUESTIONS);
+    quizData = quizData.slice(0, questionCount);
 
     currentQuestion = 0;
     score = 0;
@@ -37,6 +50,7 @@ async function startGame(category) {
     // Reset the score display for a fresh game
     document.getElementById("score").textContent = score;
 
+    document.getElementById("countPicker").style.display = "none";
     document.getElementById("menu").style.display = "none";
     document.getElementById("menuHeader").style.display = "none";
     document.getElementById("menuImage").style.display = "none";
