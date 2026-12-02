@@ -1,0 +1,1202 @@
+[
+  {
+    "question": "According to the book, what is the first thing a person is questioned about on the Day of Judgment?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Fasting",
+      "Zakah",
+      "Kindness to parents",
+      "Prayer"
+    ],
+    "answer": "Prayer",
+    "references": "Purification - Chapter 1: Purification and Water"
+  },
+  {
+    "question": "In the hadith quoted in the book, what is described as 'the key to prayer'?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The prayer call",
+      "Recitation of the Qur'an",
+      "Purification",
+      "Sincerity"
+    ],
+    "answer": "Purification",
+    "references": "Purification - Chapter 1: Purification and Water"
+  },
+  {
+    "question": "What is the substitute for water in purification when water is unavailable or cannot be used?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Olive oil",
+      "Sprinkling perfume",
+      "Rubbing with stones",
+      "Clean earth (tayammum)"
+    ],
+    "answer": "Clean earth (tayammum)",
+    "references": "Purification - Chapter 1: Purification and Water"
+  },
+  {
+    "question": "Which kinds of vessels are prohibited for eating and drinking, for both men and women?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Iron vessels",
+      "Wooden vessels",
+      "Gold and silver vessels",
+      "Leather vessels"
+    ],
+    "answer": "Gold and silver vessels",
+    "references": "Purification - Chapter 2: Disbelievers' Pots and Clothes"
+  },
+  {
+    "question": "According to the majority of scholars, the hides of dead animals may be used after they have been:",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Boiled",
+      "Dried in the sun",
+      "Buried for a day",
+      "Tanned"
+    ],
+    "answer": "Tanned",
+    "references": "Purification - Chapter 2: Disbelievers' Pots and Clothes"
+  },
+  {
+    "question": "The verse 'None touch it except the purified' (about the Qur'an) is from which surah?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Al-Baqarah",
+      "Al-Hujurat",
+      "An-Nisa",
+      "Al-Waqi'ah"
+    ],
+    "answer": "Al-Waqi'ah",
+    "references": "Purification - Chapter 3: Things Ritual Impurity Prohibits Doing"
+  },
+  {
+    "question": "Which foot should a Muslim step in with when entering the bathroom?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Both feet together",
+      "The right foot",
+      "The left foot",
+      "Either foot, there is no preference"
+    ],
+    "answer": "The left foot",
+    "references": "Purification - Chapter 4: Etiquette of Answering Call of Nature"
+  },
+  {
+    "question": "What is prohibited while answering the call of nature outdoors?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Facing east",
+      "Doing so at night",
+      "Facing or turning one's back to the qiblah",
+      "Standing at all"
+    ],
+    "answer": "Facing or turning one's back to the qiblah",
+    "references": "Purification - Chapter 4: Etiquette of Answering Call of Nature"
+  },
+  {
+    "question": "According to the book, who was the first to use the siwak?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Prophet Ibrahim (Abraham)",
+      "Prophet Musa (Moses)",
+      "Prophet Nuh (Noah)",
+      "Prophet Isa (Jesus)"
+    ],
+    "answer": "Prophet Ibrahim (Abraham)",
+    "references": "Purification - Chapter 5: Siwak and Acts of Natural Disposition"
+  },
+  {
+    "question": "Which of the following is among the five practices of natural disposition mentioned in the hadith?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Shaving the head",
+      "Fasting on Mondays",
+      "Clipping the nails",
+      "Wearing perfume"
+    ],
+    "answer": "Clipping the nails",
+    "references": "Purification - Chapter 5: Siwak and Acts of Natural Disposition"
+  },
+  {
+    "question": "How many conditions of ablution does the book list?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Six",
+      "Five",
+      "Ten",
+      "Eight"
+    ],
+    "answer": "Eight",
+    "references": "Purification - Chapter 6: Ablution"
+  },
+  {
+    "question": "Washing the whole face in ablution includes rinsing which parts?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The throat and chest",
+      "The eyes",
+      "The ears and the neck",
+      "The mouth and the nose"
+    ],
+    "answer": "The mouth and the nose",
+    "references": "Purification - Chapter 6: Ablution"
+  },
+  {
+    "question": "How many times is the head wiped in ablution?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Four times",
+      "Twice",
+      "Once",
+      "Three times"
+    ],
+    "answer": "Once",
+    "references": "Purification - Chapter 7: Way of Performing Ablution"
+  },
+  {
+    "question": "For how long may a traveler (whose journey permits shortening prayer) wipe over the khuffs?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Seven days and nights",
+      "Twelve hours",
+      "One day and night",
+      "Three days and nights"
+    ],
+    "answer": "Three days and nights",
+    "references": "Purification - Chapter 8: Wiping over the Khuffs"
+  },
+  {
+    "question": "Eating the meat of which animal is mentioned as nullifying ablution?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Camel",
+      "Sheep",
+      "Cow",
+      "Chicken"
+    ],
+    "answer": "Camel",
+    "references": "Purification - Chapter 9: Things Nullifying Ablution"
+  },
+  {
+    "question": "How many cases make a ritual bath obligatory according to the book?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Eight",
+      "Six",
+      "Four",
+      "Three"
+    ],
+    "answer": "Six",
+    "references": "Purification - Chapter 10: Ritual Bathing"
+  },
+  {
+    "question": "Which of the following obligates a ritual bath for both partners even without ejaculation?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Passing wind",
+      "Ordinary sleep",
+      "Eating camel meat",
+      "Sexual intercourse"
+    ],
+    "answer": "Sexual intercourse",
+    "references": "Purification - Chapter 10: Ritual Bathing"
+  },
+  {
+    "question": "What does the word 'tayammum' mean in Arabic, linguistically?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Cleansing",
+      "Earth",
+      "Intention",
+      "Wiping"
+    ],
+    "answer": "Intention",
+    "references": "Purification - Chapter 11: Tayammum (Dry Ablution)"
+  },
+  {
+    "question": "How does the Prophet's tayammum, as described in the book, proceed?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Strike the earth three times and wipe the arms to the shoulders",
+      "Wash the face three times with sand",
+      "Wipe the feet and head only",
+      "Strike the earth once, then wipe the face and hands"
+    ],
+    "answer": "Strike the earth once, then wipe the face and hands",
+    "references": "Purification - Chapter 11: Tayammum (Dry Ablution)"
+  },
+  {
+    "question": "How should a utensil be washed after a dog licks it?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Seven times, the first with earth",
+      "Three times with soap",
+      "Once with water",
+      "Five times with vinegar"
+    ],
+    "answer": "Seven times, the first with earth",
+    "references": "Purification - Chapter 12: Removal of Impurity"
+  },
+  {
+    "question": "After her period ends, what must a woman make up?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The missed fasts but not the missed prayers",
+      "Both the fasts and the prayers",
+      "Neither the fasts nor the prayers",
+      "The missed prayers but not the missed fasts"
+    ],
+    "answer": "The missed fasts but not the missed prayers",
+    "references": "Purification - Chapter 13: Menstruation and Postnatal Bleeding"
+  },
+  {
+    "question": "What is the maximum period of postnatal bleeding according to the majority of scholars?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Forty days",
+      "Sixty days",
+      "Thirty days",
+      "Twenty days"
+    ],
+    "answer": "Forty days",
+    "references": "Purification - Chapter 13: Menstruation and Postnatal Bleeding"
+  },
+  {
+    "question": "On which night was the obligation of the five prayers decreed?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Laylat al-Qadr",
+      "The night before Badr",
+      "The Night of the Hijrah",
+      "The Night of Al-Mi'raj (Ascension)"
+    ],
+    "answer": "The Night of Al-Mi'raj (Ascension)",
+    "references": "Prayer - Chapter 1: Obligation of the Five Prayers"
+  },
+  {
+    "question": "What does 'prayer' (salah) mean linguistically?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Standing",
+      "Remembrance",
+      "Invocation",
+      "Bowing"
+    ],
+    "answer": "Invocation",
+    "references": "Prayer - Chapter 1: Obligation of the Five Prayers"
+  },
+  {
+    "question": "In which year after the Prophet's migration to Medina was the prayer call (adhan) prescribed?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The fifth year",
+      "The first year",
+      "The second year",
+      "The tenth year"
+    ],
+    "answer": "The first year",
+    "references": "Prayer - Chapter 2: Prayer Call (Adhan) and Immediate Prayer Call (Iqamah)"
+  },
+  {
+    "question": "To whom was the wording of the adhan revealed in a vision?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Bilal ibn Rabah",
+      "Abu Bakr",
+      "Abdullah ibn Zayd",
+      "Umar ibn Al-Khattab"
+    ],
+    "answer": "Abdullah ibn Zayd",
+    "references": "Prayer - Chapter 2: Prayer Call (Adhan) and Immediate Prayer Call (Iqamah)"
+  },
+  {
+    "question": "Which is the second condition of prayer listed in the book?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Performing it at its specified time",
+      "Intention",
+      "Facing the qiblah",
+      "Concealing the 'awrah"
+    ],
+    "answer": "Concealing the 'awrah",
+    "references": "Prayer - Chapter 3: Prayer Conditions"
+  },
+  {
+    "question": "Where is the real place of intention for prayer?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The tongue",
+      "The mosque",
+      "The heart",
+      "The hands"
+    ],
+    "answer": "The heart",
+    "references": "Prayer - Chapter 3: Prayer Conditions"
+  },
+  {
+    "question": "How should a Muslim walk to the mosque once the iqamah is called?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Only after the imam begins reciting",
+      "Running to catch the opening takbir",
+      "With calmness and without haste",
+      "As fast as possible"
+    ],
+    "answer": "With calmness and without haste",
+    "references": "Prayer - Chapter 4: Etiquette of Heading for Mosque"
+  },
+  {
+    "question": "With which foot should a Muslim enter the mosque?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The right foot",
+      "The left foot",
+      "Either one",
+      "Both together"
+    ],
+    "answer": "The right foot",
+    "references": "Prayer - Chapter 4: Etiquette of Heading for Mosque"
+  },
+  {
+    "question": "How many integral parts of prayer does the book list?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Ten",
+      "Fourteen",
+      "Twenty",
+      "Seven"
+    ],
+    "answer": "Fourteen",
+    "references": "Prayer - Chapter 5: Prayer: Integral Parts, Obligatory Practices and Acts of the Sunnah"
+  },
+  {
+    "question": "If one is unable to pray standing or sitting, how should one pray according to the hadith?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Lying on one's side",
+      "The prayer is postponed",
+      "Face down",
+      "On one's back only"
+    ],
+    "answer": "Lying on one's side",
+    "references": "Prayer - Chapter 5: Prayer: Integral Parts, Obligatory Practices and Acts of the Sunnah"
+  },
+  {
+    "question": "What happens if someone inattentively neglects an obligatory practice (not an integral part) of prayer?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The prayer remains valid and the Prostration of Forgetfulness is obligatory",
+      "The prayer is invalid",
+      "Nothing is required",
+      "The whole prayer must be repeated twice"
+    ],
+    "answer": "The prayer remains valid and the Prostration of Forgetfulness is obligatory",
+    "references": "Prayer - Chapter 5: Prayer: Integral Parts, Obligatory Practices and Acts of the Sunnah"
+  },
+  {
+    "question": "In which prayers did the Prophet recite aloud in the first two rak'ahs?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Zuhr and 'Asr",
+      "Only Fajr",
+      "Fajr, Maghrib and 'Isha'",
+      "Zuhr, 'Asr and Maghrib"
+    ],
+    "answer": "Fajr, Maghrib and 'Isha'",
+    "references": "Prayer - Chapter 6: Manner of Prayer"
+  },
+  {
+    "question": "Where did the Prophet place his hands after the opening takbir?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "On his sides",
+      "Over his navel only",
+      "On his chest",
+      "Hanging loose"
+    ],
+    "answer": "On his chest",
+    "references": "Prayer - Chapter 6: Manner of Prayer"
+  },
+  {
+    "question": "Unnecessarily closing one's eyes in prayer is described as a practice of which people?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The Christians",
+      "The polytheists of Makkah",
+      "The hypocrites",
+      "The Jews"
+    ],
+    "answer": "The Jews",
+    "references": "Prayer - Chapter 7: Prayer: Detestable Acts"
+  },
+  {
+    "question": "Approximately how high should the barrier (sutrah) placed in front of one praying be?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "About one handspan",
+      "About one cubit",
+      "About two cubits",
+      "About one meter"
+    ],
+    "answer": "About one cubit",
+    "references": "Prayer - Chapter 8: Prayer: Desirable and Permissible Acts"
+  },
+  {
+    "question": "How many prostrations make up the Prostration of Forgetfulness?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Two",
+      "Three",
+      "One",
+      "Four"
+    ],
+    "answer": "Two",
+    "references": "Prayer - Chapter 9: Prostration of Forgetfulness"
+  },
+  {
+    "question": "In which case is the Prostration of Forgetfulness performed?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "When one prays late",
+      "When one inattentively performs something additional in prayer",
+      "When one prays in a mosque",
+      "When one prays alone"
+    ],
+    "answer": "When one inattentively performs something additional in prayer",
+    "references": "Prayer - Chapter 9: Prostration of Forgetfulness"
+  },
+  {
+    "question": "After the obligatory prayer, how many times is each of Subhan-Allah, Alhamdulillah and Allahu-Akbar said in the hadith?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "One hundred",
+      "Ten",
+      "Three",
+      "Thirty-three"
+    ],
+    "answer": "Thirty-three",
+    "references": "Prayer - Chapter 10: Dhikr (Remembrance of Allah) Following Prayer"
+  },
+  {
+    "question": "Which is the most stressed of the regular voluntary prayers?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Eclipse Prayer",
+      "Duha",
+      "Witr",
+      "Tarawih"
+    ],
+    "answer": "Witr",
+    "references": "Prayer - Chapter 11: Voluntary Prayer"
+  },
+  {
+    "question": "When does the time of the Witr Prayer begin and end?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "After Fajr until sunrise",
+      "After Maghrib until 'Isha'",
+      "After 'Isha' until dawn",
+      "From midday until 'Asr"
+    ],
+    "answer": "After 'Isha' until dawn",
+    "references": "Prayer - Chapter 12: Witr Prayer"
+  },
+  {
+    "question": "What is the largest number of continuous rak'ahs of Witr mentioned in the book, performed with one final taslim?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Fifteen",
+      "Seven",
+      "Thirteen",
+      "Eleven"
+    ],
+    "answer": "Eleven",
+    "references": "Prayer - Chapter 12: Witr Prayer"
+  },
+  {
+    "question": "What does the word 'Tarawih' mean?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Recitation of the Qur'an",
+      "Intervals of relaxation",
+      "Supplication",
+      "Night vigil"
+    ],
+    "answer": "Intervals of relaxation",
+    "references": "Prayer - Chapter 13: Tarawih Prayer"
+  },
+  {
+    "question": "Why did the Prophet stop leading the people in Tarawih after a few nights?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The mosque became too crowded",
+      "He feared it might become obligatory on them",
+      "Because of rain",
+      "He was traveling"
+    ],
+    "answer": "He feared it might become obligatory on them",
+    "references": "Prayer - Chapter 13: Tarawih Prayer"
+  },
+  {
+    "question": "How many rak'ahs make up the sunnah ratibah in the main narration of Ibn 'Umar?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Seventeen",
+      "Ten",
+      "Three",
+      "Five"
+    ],
+    "answer": "Ten",
+    "references": "Prayer - Chapter 14: Sunnah Ratibah: Prayers Performed along with Obligatory Prayers"
+  },
+  {
+    "question": "How many rak'ahs of Duha did the Prophet pray on the day of the Conquest of Makkah?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Twelve",
+      "Two",
+      "Four",
+      "Eight"
+    ],
+    "answer": "Eight",
+    "references": "Prayer - Chapter 15: Duha (Forenoon) Prayer"
+  },
+  {
+    "question": "What is the ruling on the Prostration of Recitation in the book?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Obligatory only for the reciter",
+      "Obligatory for everyone",
+      "A Sunnah for both the reciter and the listener",
+      "Forbidden outside of prayer"
+    ],
+    "answer": "A Sunnah for both the reciter and the listener",
+    "references": "Prayer - Chapter 16: Prostration of Recitation"
+  },
+  {
+    "question": "Which prayer did the Prophet say is most excellent after the prescribed prayers?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Eclipse Prayer",
+      "Prayer in the middle of the night",
+      "Duha Prayer",
+      "Witr Prayer"
+    ],
+    "answer": "Prayer in the middle of the night",
+    "references": "Prayer - Chapter 17: Non-regular Supererogatory Prayer"
+  },
+  {
+    "question": "How many times does the book list at which prayer is forbidden?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Three",
+      "Seven",
+      "Two",
+      "Five"
+    ],
+    "answer": "Five",
+    "references": "Prayer - Chapter 18: Times When Prayer Is Forbidden"
+  },
+  {
+    "question": "After dawn breaks, which prayer alone is permitted before sunrise?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Any voluntary prayer",
+      "Duha",
+      "Tarawih",
+      "The two rak'ahs of Fajr"
+    ],
+    "answer": "The two rak'ahs of Fajr",
+    "references": "Prayer - Chapter 18: Times When Prayer Is Forbidden"
+  },
+  {
+    "question": "If someone has already prayed alone and then finds a congregation praying, what should he do?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Remain outside",
+      "Wait until they finish",
+      "Leave without praying with them",
+      "Join them, and it counts as supererogatory for him"
+    ],
+    "answer": "Join them, and it counts as supererogatory for him",
+    "references": "Prayer - Chapter 19: Congregational Prayer"
+  },
+  {
+    "question": "The latecomer is counted as having caught a rak'ah if he joins the imam during which position?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The bowing (ruku')",
+      "After the taslim",
+      "The final tashahhud",
+      "The prostration"
+    ],
+    "answer": "The bowing (ruku')",
+    "references": "Prayer - Chapter 20: The Latecomer to Congregational Prayer"
+  },
+  {
+    "question": "According to the hadith, under what condition may women go to the mosque?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Without being perfumed",
+      "Only with their fathers",
+      "Only on Fridays",
+      "Only at night"
+    ],
+    "answer": "Without being perfumed",
+    "references": "Prayer - Chapter 21: Women's Attendance in Mosques"
+  },
+  {
+    "question": "Who is the most worthy to lead people in prayer?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The one with the best voice",
+      "The one most versed in the Book of Allah",
+      "The wealthiest person",
+      "The oldest person"
+    ],
+    "answer": "The one most versed in the Book of Allah",
+    "references": "Prayer - Chapter 22: Imamate (in Prayer)"
+  },
+  {
+    "question": "According to the hadith quoted, who should not lead a man in prayer?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "A woman",
+      "A blind man",
+      "A traveler",
+      "A young man"
+    ],
+    "answer": "A woman",
+    "references": "Prayer - Chapter 23: Invalid Imamate"
+  },
+  {
+    "question": "What did the Prophet tell the Companion who asked to be appointed imam of his people?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Lead them as lightly as the weakest of them can bear",
+      "Lead them with very long recitation",
+      "Choose someone else",
+      "Pray only in the mosque of Medina"
+    ],
+    "answer": "Lead them as lightly as the weakest of them can bear",
+    "references": "Prayer - Chapter 24: Duties of the Imam"
+  },
+  {
+    "question": "How many rak'ahs may a traveler shorten a four-rak'ah prayer to?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Three",
+      "One",
+      "Four",
+      "Two"
+    ],
+    "answer": "Two",
+    "references": "Prayer - Chapter 25: Prayer of Those Having Legal Excuses"
+  },
+  {
+    "question": "For whom is the Jumu'ah Prayer an individual duty?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Women only",
+      "Only the people of the city",
+      "Every Muslim including travelers",
+      "Every legally competent, free, resident male Muslim"
+    ],
+    "answer": "Every legally competent, free, resident male Muslim",
+    "references": "Prayer - Chapter 26: Jumu'ah (Friday) Prayer"
+  },
+  {
+    "question": "According to the hadith, which day did Christians take for their day of prayer instead of Friday?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Thursday",
+      "Sunday",
+      "Monday",
+      "Saturday"
+    ],
+    "answer": "Sunday",
+    "references": "Prayer - Chapter 26: Jumu'ah (Friday) Prayer"
+  },
+  {
+    "question": "When is the 'Id Prayer performed in relation to the sermon?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "After the sermon",
+      "During the sermon",
+      "It has no sermon",
+      "Before the sermon"
+    ],
+    "answer": "Before the sermon",
+    "references": "Prayer - Chapter 27: Two Feasts ('Ids) Prayer"
+  },
+  {
+    "question": "How does the book classify inventing additional feasts such as birthdays?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Neutral custom",
+      "Obligatory",
+      "An innovation (bid'ah)",
+      "Recommended"
+    ],
+    "answer": "An innovation (bid'ah)",
+    "references": "Prayer - Chapter 27: Two Feasts ('Ids) Prayer"
+  },
+  {
+    "question": "How is the Qur'an recited in the Eclipse Prayer?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Silently",
+      "Only in the second rak'ah",
+      "Aloud",
+      "Only Al-Fatihah silently"
+    ],
+    "answer": "Aloud",
+    "references": "Prayer - Chapter 28: Eclipse Prayer"
+  },
+  {
+    "question": "Which earlier prophet is mentioned in the Qur'an as having prayed for water for his people?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Musa (Moses)",
+      "Ibrahim (Abraham)",
+      "Nuh (Noah)",
+      "Yusuf (Joseph)"
+    ],
+    "answer": "Musa (Moses)",
+    "references": "Prayer - Chapter 29: Rain Prayer"
+  },
+  {
+    "question": "How many takbirs are said in the Funeral Prayer?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Five",
+      "Four",
+      "Three",
+      "Two"
+    ],
+    "answer": "Four",
+    "references": "Prayer - Chapter 30: Death and Burial"
+  },
+  {
+    "question": "What reward is described for accompanying a funeral until the burial?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "No specific reward",
+      "One qirat only",
+      "Two qirats, each like a huge mountain",
+      "A single dirham"
+    ],
+    "answer": "Two qirats, each like a huge mountain",
+    "references": "Prayer - Chapter 30: Death and Burial"
+  },
+  {
+    "question": "In how many places in the Qur'an does Allah join Zakah with prayer, according to the book?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Forty",
+      "One hundred",
+      "Eighty-two",
+      "Twelve"
+    ],
+    "answer": "Eighty-two",
+    "references": "Zakah - Chapter 1: Zakah: Legality and Virtue"
+  },
+  {
+    "question": "In which year after the Hijrah was Zakah enjoined?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The tenth year",
+      "The first year",
+      "The fifth year",
+      "The second year"
+    ],
+    "answer": "The second year",
+    "references": "Zakah - Chapter 1: Zakah: Legality and Virtue"
+  },
+  {
+    "question": "Which Caliph said, 'I will fight those who differentiate between prayer and Zakah'?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Abu Bakr As-Siddiq",
+      "Ali ibn Abi Talib",
+      "Umar ibn Al-Khattab",
+      "Uthman ibn Affan"
+    ],
+    "answer": "Abu Bakr As-Siddiq",
+    "references": "Zakah - Chapter 1: Zakah: Legality and Virtue"
+  },
+  {
+    "question": "Which pillar of Islam is Zakah, according to the book?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The first",
+      "The third",
+      "The fifth",
+      "The second"
+    ],
+    "answer": "The third",
+    "references": "Zakah - Chapter 1: Zakah: Legality and Virtue"
+  },
+  {
+    "question": "Zakah is due on camels, cows and sheep only when they are:",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Fed purchased fodder all year",
+      "Used for plowing and carrying loads",
+      "Kept for meat only",
+      "Grazing and used for milk and breeding"
+    ],
+    "answer": "Grazing and used for milk and breeding",
+    "references": "Zakah - Chapter 2: Zakah: Grazing Animals and Livestock"
+  },
+  {
+    "question": "How many sheep are given as Zakah for every five camels?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Two sheep",
+      "Five sheep",
+      "One sheep",
+      "Three sheep"
+    ],
+    "answer": "One sheep",
+    "references": "Zakah - Chapter 2: Zakah: Grazing Animals and Livestock"
+  },
+  {
+    "question": "What is due as Zakah if one owns between thirty-six and forty-five camels?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Four sheep",
+      "Two she-camels",
+      "One two-year-old she-camel",
+      "One sheep"
+    ],
+    "answer": "One two-year-old she-camel",
+    "references": "Zakah - Chapter 2: Zakah: Grazing Animals and Livestock"
+  },
+  {
+    "question": "What is the nisab for Zakah on grains and dates?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Ten wasqs",
+      "Five wasqs",
+      "Twenty wasqs",
+      "One wasq"
+    ],
+    "answer": "Five wasqs",
+    "references": "Zakah - Chapter 3: Zakah: Grains, Fruits, Honey, Minerals and Rikaz"
+  },
+  {
+    "question": "What fraction is due on a crop irrigated by rain or natural springs?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "One-fifth",
+      "One-tenth",
+      "One-twentieth",
+      "One-fortieth"
+    ],
+    "answer": "One-tenth",
+    "references": "Zakah - Chapter 3: Zakah: Grains, Fruits, Honey, Minerals and Rikaz"
+  },
+  {
+    "question": "What fraction is due on a crop irrigated by effort, such as from wells?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "One-fortieth",
+      "One-half",
+      "One-tenth",
+      "One-twentieth (5%)"
+    ],
+    "answer": "One-twentieth (5%)",
+    "references": "Zakah - Chapter 3: Zakah: Grains, Fruits, Honey, Minerals and Rikaz"
+  },
+  {
+    "question": "What is the nisab of gold according to the book?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "20 grams",
+      "595 grams",
+      "200 grams",
+      "85 grams"
+    ],
+    "answer": "85 grams",
+    "references": "Zakah - Chapter 4: Zakah: Gold and Silver"
+  },
+  {
+    "question": "What is the due rate of Zakah on gold and silver?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "One-tenth (10%)",
+      "One-twentieth (5%)",
+      "One-fifth (20%)",
+      "One-fortieth (2.5%)"
+    ],
+    "answer": "One-fortieth (2.5%)",
+    "references": "Zakah - Chapter 4: Zakah: Gold and Silver"
+  },
+  {
+    "question": "For how long must trade goods be owned before Zakah is due?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "A whole lunar year",
+      "Forty days",
+      "One month",
+      "Three lunar years"
+    ],
+    "answer": "A whole lunar year",
+    "references": "Zakah - Chapter 5: Zakah: Trade Goods"
+  },
+  {
+    "question": "What quantity of food did the Prophet enjoin for Zakatul-Fitr?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Two sa's",
+      "One sa'",
+      "Ten sa's",
+      "Half a sa'"
+    ],
+    "answer": "One sa'",
+    "references": "Zakah - Chapter 6: Zakatul-Fitr (Fast-breaking Zakah)"
+  },
+  {
+    "question": "When did the Prophet order Zakatul-Fitr to be given?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "In the middle of Ramadan",
+      "Before going out to the Feast Prayer",
+      "Any time during the year",
+      "After the Feast Prayer"
+    ],
+    "answer": "Before going out to the Feast Prayer",
+    "references": "Zakah - Chapter 6: Zakatul-Fitr (Fast-breaking Zakah)"
+  },
+  {
+    "question": "What is required for Zakah to be validly given?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Intention",
+      "Announcing it publicly",
+      "A witness",
+      "Giving it in the mosque"
+    ],
+    "answer": "Intention",
+    "references": "Zakah - Chapter 7: Giving Zakah"
+  },
+  {
+    "question": "Who must pay Zakah due on the property of a child or an insane person?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The guardian",
+      "The nearest relative",
+      "No one",
+      "The child when he grows up"
+    ],
+    "answer": "The guardian",
+    "references": "Zakah - Chapter 7: Giving Zakah"
+  },
+  {
+    "question": "In which surah does Allah list the recipients of Zakah?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "An-Nur",
+      "Al-Isra",
+      "At-Tawbah",
+      "Al-Baqarah"
+    ],
+    "answer": "At-Tawbah",
+    "references": "Zakah - Chapter 8: Entitled Recipients of Zakah"
+  },
+  {
+    "question": "Which of the following is one of the entitled recipients of Zakah?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "The giver's chosen relatives",
+      "Wealthy merchants",
+      "Those employed to collect it",
+      "Builders of mosques"
+    ],
+    "answer": "Those employed to collect it",
+    "references": "Zakah - Chapter 8: Entitled Recipients of Zakah"
+  },
+  {
+    "question": "How is giving voluntary charity recommended to be done?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Always publicly",
+      "Only to relatives",
+      "Secretly, unless doing it openly encourages others",
+      "Only during Ramadan"
+    ],
+    "answer": "Secretly, unless doing it openly encourages others",
+    "references": "Zakah - Chapter 9: Desirable Charity"
+  },
+  {
+    "question": "If the sky is overcast and the new moon of Ramadan cannot be seen, what should be done?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Begin fasting immediately",
+      "Complete Sha'ban as thirty days",
+      "Wait for the next night",
+      "Fast only if a scholar announces it"
+    ],
+    "answer": "Complete Sha'ban as thirty days",
+    "references": "Fasting - Chapter 1: Fasting Ramadan: Obligation and Timing"
+  },
+  {
+    "question": "If a disbeliever embraces Islam during Ramadan, what should he do?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Wait until the next Ramadan",
+      "Make up the whole month",
+      "Fast only the last ten days",
+      "Fast the rest of the month"
+    ],
+    "answer": "Fast the rest of the month",
+    "references": "Fasting - Chapter 1: Fasting Ramadan: Obligation and Timing"
+  },
+  {
+    "question": "According to the book, Satan circulates in a person's body like the circulation of:",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Light",
+      "Wind",
+      "Blood",
+      "Water"
+    ],
+    "answer": "Blood",
+    "references": "Fasting - Chapter 1: Fasting Ramadan: Obligation and Timing"
+  },
+  {
+    "question": "Between which times does the daily fast run?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "From midnight until sunset",
+      "From daybreak until sunset",
+      "From 'Isha' until dawn",
+      "From sunrise until midday"
+    ],
+    "answer": "From daybreak until sunset",
+    "references": "Fasting - Chapter 2: Beginning and End of a Fasting Day"
+  },
+  {
+    "question": "Which pre-dawn meal did the Prophet encourage, saying there is a blessing in it?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Brunch",
+      "Sahur",
+      "Dinner",
+      "Iftar"
+    ],
+    "answer": "Sahur",
+    "references": "Fasting - Chapter 2: Beginning and End of a Fasting Day"
+  },
+  {
+    "question": "What is it a Sunnah to break one's fast with?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Bread",
+      "Meat",
+      "Milk",
+      "Ripe dates"
+    ],
+    "answer": "Ripe dates",
+    "references": "Fasting - Chapter 2: Beginning and End of a Fasting Day"
+  },
+  {
+    "question": "Which nullifier requires expiation in addition to making up the day?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Vomiting",
+      "Ejaculation from kissing",
+      "Sexual intercourse",
+      "Deliberate drinking"
+    ],
+    "answer": "Sexual intercourse",
+    "references": "Fasting - Chapter 3: Things Nullifying Fasting"
+  },
+  {
+    "question": "If a fasting person eats or drinks forgetfully, what is the ruling?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "His fast remains valid and he completes it",
+      "He must pay expiation",
+      "He must make up the day",
+      "The fast is nullified"
+    ],
+    "answer": "His fast remains valid and he completes it",
+    "references": "Fasting - Chapter 3: Things Nullifying Fasting"
+  },
+  {
+    "question": "If someone cannot free a slave as expiation for breaking the fast through intercourse, what is the next step?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Fast two consecutive months",
+      "Give an animal in charity",
+      "Fast one day",
+      "Feed ten poor people"
+    ],
+    "answer": "Fast two consecutive months",
+    "references": "Fasting - Chapter 3: Things Nullifying Fasting"
+  },
+  {
+    "question": "If a fasting person ejaculates due to kissing or touching, what is required?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Neither",
+      "Making up the day without expiation",
+      "Expiation without making up the day",
+      "Both making up and expiation"
+    ],
+    "answer": "Making up the day without expiation",
+    "references": "Fasting - Chapter 3: Things Nullifying Fasting"
+  },
+  {
+    "question": "In which month did 'A'ishah make up her missed fasts of Ramadan?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Dhul-Qa'dah",
+      "Rajab",
+      "Shawwal",
+      "Sha'ban"
+    ],
+    "answer": "Sha'ban",
+    "references": "Fasting - Chapter 4: Making up for Missed Days of Ramadan"
+  },
+  {
+    "question": "What is the ruling on delaying the make-up of missed Ramadan fasts until after the next Ramadan without a legal excuse?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Recommended",
+      "Rewarded",
+      "Obligatory",
+      "Impermissible"
+    ],
+    "answer": "Impermissible",
+    "references": "Fasting - Chapter 4: Making up for Missed Days of Ramadan"
+  },
+  {
+    "question": "What must an elderly person unable to fast do for each missed day?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "Free a slave",
+      "Fast two days later",
+      "Feed one poor person (half a sa')",
+      "Nothing at all"
+    ],
+    "answer": "Feed one poor person (half a sa')",
+    "references": "Fasting - Chapter 5: Breaking the Fast: Illness or Old Age"
+  },
+  {
+    "question": "Which of the following must make up the missed fasts rather than feed a poor person?",
+    "image": "images/fiqh/fiqh.jpg",
+    "choices": [
+      "A hopelessly sick person",
+      "A very old person unable to fast",
+      "A person who is over ninety",
+      "A traveler"
+    ],
+    "answer": "A traveler",
+    "references": "Fasting - Chapter 5: Breaking the Fast: Illness or Old Age"
+  }
+]
