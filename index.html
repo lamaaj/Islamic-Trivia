@@ -36,6 +36,9 @@
     <!-- Game screen -->
     <div id="game" style="display:none;">
 
+        <!-- End quiz button (top right) -->
+        <button id="endQuizButton" onclick="openEndQuizModal()">End Quiz</button>
+
         <!-- Progress bar -->
         <div id="progressBarContainer">
             <div id="progressBar"></div>
@@ -57,6 +60,19 @@
 
         <!-- References (replaces the old score spot; hidden until answered) -->
         <p id="references" style="display:none;"></p>
+
+        <!-- Next button (appears after an answer is given) -->
+        <button id="nextButton" style="display:none;" onclick="nextQuestion()">Next</button>
+    </div>
+
+    <!-- End quiz confirmation window -->
+    <div id="endQuizModal" style="display:none;">
+        <div id="endQuizBox">
+            <h3>End the quiz?</h3>
+            <p>Do you want to end the quiz and return to the main menu, or continue the quiz?</p>
+            <button id="confirmEndButton" onclick="endQuizAndReturn()">End Quiz</button>
+            <button id="continueButton" onclick="closeEndQuizModal()">Continue Quiz</button>
+        </div>
     </div>
 
     <!-- Results screen -->

@@ -6,9 +6,6 @@ let wrongAnswers = [];
 // Number of questions per game (chosen by the player on the menu screen)
 let questionCount = 10;
 
-// How long feedback + references stay on screen before the next question (ms)
-const FEEDBACK_DELAY = 5000;
-
 // --------------------------- Choose number of questions
 
 function setQuestionCount(count, clickedButton) {
@@ -93,6 +90,9 @@ function loadQuestion() {
 
     document.getElementById("feedback").textContent = "";
 
+    // Hide the Next button until this question has been answered
+    document.getElementById("nextButton").style.display = "none";
+
     // Hide references until this question has been answered
     const references = document.getElementById("references");
     references.textContent = "";
@@ -106,9 +106,18 @@ function checkAnswer(selectedAnswer) {
     const question = quizData[currentQuestion];
     const feedback = document.getElementById("feedback");
 
-    // Disable all buttons on first click to prevent multiple answers
+    // Disable all buttons on first click to prevent multiple answers,
+    // and highlight the correct answer green and a wrong pick red
     const buttons = document.querySelectorAll("#choices button");
-    buttons.forEach(button => button.disabled = true);
+    buttons.forEach(button => {
+        button.disabled = true;
+
+        if (button.textContent === question.answer) {
+            button.classList.add("correct");
+        } else if (button.textContent === selectedAnswer) {
+            button.classList.add("incorrect");
+        }
+    });
 
     if (selectedAnswer === question.answer) {
 
@@ -136,17 +145,39 @@ function checkAnswer(selectedAnswer) {
         references.style.display = "block";
     }
 
+    // Show the Next button (labelled "See Results" on the last question)
+    const nextButton = document.getElementById("nextButton");
+    nextButton.textContent =
+        (currentQuestion + 1 < quizData.length) ? "Next" : "See Results";
+    nextButton.style.display = "block";
+}
+
+// --------------------------- Next Question
+
+function nextQuestion() {
+
     currentQuestion++;
 
-    setTimeout(() => {
+    if (currentQuestion < quizData.length) {
+        loadQuestion();
+    } else {
+        endGame();
+    }
+}
 
-        if (currentQuestion < quizData.length) {
-            loadQuestion();
-        } else {
-            endGame();
-        }
+// --------------------------- End Quiz Early
 
-    }, FEEDBACK_DELAY);
+function openEndQuizModal() {
+    document.getElementById("endQuizModal").style.display = "flex";
+}
+
+function closeEndQuizModal() {
+    document.getElementById("endQuizModal").style.display = "none";
+}
+
+function endQuizAndReturn() {
+    // Reloading resets the quiz state and shows the main menu again
+    location.reload();
 }
 
 // --------------------------- End Game
